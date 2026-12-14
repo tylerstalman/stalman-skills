@@ -1,6 +1,6 @@
 # Visual inserts
 
-Use GPT‑6.3 in Codex to create and revise FSC animations. Give it the current spoken cue, the approved FSC reference or editable template, and the original brand assets. Match the established typography, paper treatment, layout, caption clearance, and entrance, hold and exit timing. If GPT‑6.3 is unavailable, identify the available model before substituting it.
+Use Astra 6.3 in Codex to create and revise FSC animations. Give it the current spoken cue, the approved FSC reference or editable template, and the original brand assets. Match the established typography, paper treatment, layout, caption clearance, and entrance, hold and exit timing. If Astra 6.3 is unavailable, identify the available model before substituting it.
 
 Read [camera-card production](camera-card-production.md) when building a camera card. Shared rules for every channel are in [visual production](../../short-form-video-core/references/visual-production.md).
 
